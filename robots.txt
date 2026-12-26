@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://matrix-destiny-tool.vercel.app/sitemap.xml
